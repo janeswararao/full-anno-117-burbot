@@ -202,6 +202,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Anno 117: Pax Romana · Updated 2026-12-08 · Shared under the MIT License*
+*Anno 117: Pax Romana · Updated 2026-12-09 · Shared under the MIT License*
 
-<!-- last reviewed 2026-12-08 -->
+<!-- last reviewed 2026-12-09 -->
